@@ -1,0 +1,28 @@
+# TensorFlow 2.2 依赖清单（Python 3.8）
+#
+# 安装方式（任选其一）：
+#   conda create -n tf22 python=3.8 -y
+#   conda activate tf22
+#   pip install -r requirements.txt
+#
+# 说明：
+# - tensorflow 2.2.0 自带 tf.keras（版本标识 2.3.0-tf），无需单独安装 keras；
+# - numpy / scipy / h5py / protobuf 必须锁定到 2.2.0 兼容版本，
+#   新版 numpy（1.19+）与 protobuf 4+ 会导致 TF2.2 导入失败；
+# - scikit-learn 0.23.2 提供 accuracy_score / classification_report /
+#   confusion_matrix（Top-5 准确率由 numpy 计算）；
+# - 使用清华镜像加速：-i https://pypi.tuna.tsinghua.edu.cn/simple
+
+tensorflow==2.2.0
+numpy==1.18.5
+scipy==1.4.1
+h5py==2.10.0
+protobuf==3.20.3
+scikit-learn==0.23.2
+matplotlib==3.3.4
+pandas==1.1.5
+Pillow==9.5.0
+
+# Jupyter Notebook（课程设计要求）
+notebook==6.5.7
+ipykernel==6.17.1

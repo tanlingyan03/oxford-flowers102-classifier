@@ -1,0 +1,22 @@
+ Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+ 数据集和权重
+data_v2/
+checkpoints/
+outputs/
+reports/
+*.pth
+*.pt
+*.ckpt
+*.tar.gz
+*.zip
+
+# 日志
+runs/
+logs/
+*.log
